@@ -5,3 +5,5 @@ it will take 10 days to start the real program.
 let get to work at time tommorow and find out the real use of ai usecases in turf
 work to plan some stuff
 let do some fix work that we need to do in meantime and make some money.
+work in progess
+
