@@ -6,4 +6,5 @@ let get to work at time tommorow and find out the real use of ai usecases in tur
 work to plan some stuff
 let do some fix work that we need to do in meantime and make some money.
 work in progess
-
+let go to the work
+then we nnee make the think little more intereting
