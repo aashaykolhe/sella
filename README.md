@@ -8,3 +8,4 @@ let do some fix work that we need to do in meantime and make some money.
 work in progess
 let go to the work
 then we nnee make the think little more intereting
+go for planning and implementation works 
