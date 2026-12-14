@@ -9,3 +9,4 @@ work in progess
 let go to the work
 then we nnee make the think little more intereting
 go for planning and implementation works 
+let be a normal part of plan to make the things goods
